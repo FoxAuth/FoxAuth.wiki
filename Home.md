@@ -12,4 +12,8 @@ It neither connects to any remote server unless it is about to sync secret token
 
 1. Why this is Firefox only?
 
-    Because the technique we used to detect TOTP input field and to accomplish autofil is only available on Firefox. Check [this MDN article](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) if you have any interest about that.
+    Because the technique we used to detect TOTP input field and to accomplish autofil is only available on Firefox. In other words, you can only manually fill it yourself, via addon context menu or copying and pasting. Check [this MDN article](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) if you have any interest about that.
+
+2. How can I donate?
+
+    The owner has no will to accept any. Check other members if you hope to.
