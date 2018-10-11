@@ -15,7 +15,7 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
 1. Why this is Firefox only?
 
     Because the technique we used to detect TOTP input field and to accomplish autofil is **ONLY** available on Firefox. In other words, you can only manually fill it yourself on chromium-based browsers, via context menu or copying and pasting.  
-    Even if you are to fill the codes via context menu, there is a chance that the input field is created by JavaScript method so extensions can't access it on chromium-based browsers.  
+    Even if you are to fill the codes via context menu, there is a chance that the input field is created by JavaScript method so extensions can't access it in the way we implement our feature on chromium-based browsers.  
     Check [this MDN article](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) if you have any interest about that.
 
 2. How can I donate?
