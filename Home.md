@@ -2,6 +2,8 @@ Welcome to the FoxAuth wiki!
 
 ## Privacy Policy
 
+TL;DR: We **NEVER** collect anything from you, **EVER**！！！
+
 We don't have **ANY** server on our side. This extension **NEVER** try to reveal, read or send away your password but detects password input field to
   1. avoid injecting complete content scripts everywhere to improve performance.
   1. listen if TOTP input field occurs after password field.
