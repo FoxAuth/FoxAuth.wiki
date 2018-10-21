@@ -20,10 +20,14 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
     Even if you are to fill the codes via context menu, there is a chance that the input field is created by JavaScript method so extensions can't access it in the way we implement our feature on chromium-based browsers.  
     Check [this MDN article](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) if you have any interest about that.
 
-2. How can I donate?
+1. Why this extension doesn't work on some sites?
+
+    Visit `about:config`, find `extensions.webextensions.restrictedDomains`, remove three values, `accounts.firefox.com`, `addons.cdn.mozilla.net`, `addons.mozilla.org` from it.
+
+1. How can I donate?
 
     The owner has **no will** to accept any. Check other members if you hope to.
 
-3. Why some TOTP entries share the same icon but others don't / why some entry icons look different from website favicon?
+1. Why some TOTP entries share the same icon but others don't / why some entry icons look different from website favicon?
 
     Those entry icons are set as the fallback one because there isn't any built-in one that can pair. Please [tell us](https://github.com/FoxAuth/FoxAuth/issues/new) so that we can follow up.
