@@ -31,4 +31,5 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
 1. Why some TOTP entries share the same icon but others don't / why some entry icons look different from website favicon?
 
     Those entry icons are set as the fallback one because there isn't any built-in one that can pair. Please [tell us](https://github.com/FoxAuth/FoxAuth/issues/new) so that we can follow up.
+
     Update Jan-17-2019: now I have confidence we have catch up with all TOTP providers. Let us know if we missed something.
