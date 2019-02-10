@@ -20,6 +20,15 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
     Even if you are to fill the codes via context menu, there is a chance that the input field is created by JavaScript method so extensions can't access it in the way we implement our feature on chromium-based browsers.  
     Check [this MDN article](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) if you have any interest about that.
 
+1. What about permissions?
+
+    TL;DR: it will just do what is necessary. Nothing more but also nothing less.
+    - `Access your data for all websites`: every site this add-on is to scan QR and fill OTP key requires the corresponding permission. I may keep listing, but this will ensure the maximum compatibility or there will be a new release for every new site with 2FA support.
+    - `Input data to the clipboard`: for copying feature.
+    - `Display notification to you`: let you know if accounts have been added, that's all.
+    - `Access browser tabs`: for auto-fill feature this add-on need to know which tab is being operated & its current URL.
+    - `Store unlimited amount of client-side data`: just in case you have a trunk of account. It just uses as much space as needed.
+
 1. Why this extension doesn't work on some sites?
 
     Visit `about:config`, find `extensions.webextensions.restrictedDomains`, remove three values, `accounts.firefox.com`, `addons.cdn.mozilla.net`, `addons.mozilla.org` from it.
@@ -31,5 +40,3 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
 1. Why some TOTP entries share the same icon but others don't / why some entry icons look different from website favicon?
 
     Those entry icons are set as the fallback one because there isn't any built-in one that can pair. Please [tell us](https://github.com/FoxAuth/FoxAuth/issues/new) so that we can follow up.
-
-    Update Jan-17-2019: now I have confidence we have catch up with all TOTP providers. Let us know if we missed something.
