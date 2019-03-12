@@ -17,12 +17,15 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
 1. Why this is Firefox only?
 
     Because the technique we used to detect TOTP input field and to accomplish autofil is **ONLY** available on Firefox. In other words, you can only manually fill it yourself on chromium-based browsers, via context menu or copying and pasting.  
+
     Even if you are to fill the codes via context menu, there is a chance that the input field is created by JavaScript method so extensions can't access it in the way we implement our feature on chromium-based browsers.  
+
     Check [this MDN article](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) if you have any interest about that.
 
 1. What about permissions?
 
     TL;DR: it will just do what is necessary. Nothing more but also nothing less.
+
     - `Access your data for all websites`: every site this add-on is to scan QR and fill OTP key requires the corresponding permission. I may keep listing, but this will ensure the maximum compatibility or there will be a new release for every new site with 2FA support.
     - `Input data to the clipboard`: for copying feature.
     - `Display notification to you`: let you know if accounts have been added, that's all.
@@ -31,7 +34,12 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
 
 1. Why this extension doesn't work on some sites?
 
-    Visit `about:config`, find `extensions.webextensions.restrictedDomains`, remove three values, `accounts.firefox.com`, `addons.cdn.mozilla.net`, `addons.mozilla.org` from it.
+    If you mean Firefox account login page, please visit `about:config`, find `extensions.webextensions.restrictedDomains`, remove three values, `accounts.firefox.com`, `addons.cdn.mozilla.net`, `addons.mozilla.org` from it.
+    
+    If any other pages, take Twitter as an example.
+    1. check you Container environment. Foxauth will record and match it autoly. Or you may edit that entry by clicking its website icon.
+    1. check your username used to login. Twitter uses username as `account name` in its TOTP. If you input your email address during login, Foxauth will match nothing. instead, you can try username with the @ sign.
+    1. check issuer string saved in entries. If you are not confidence enough, you are **NOT** supposed to touch this. Or the autofill will most probably broken.
 
 1. How can I donate?
 
