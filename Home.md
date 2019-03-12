@@ -38,7 +38,7 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
     
     If any other pages, take Twitter as an example.
     1. check you Container environment. Foxauth will record and match it autoly. Or you may edit that entry by clicking its website icon.
-    1. check your username used to login. Twitter uses username as `account name` in its TOTP. If you input your email address during login, Foxauth will match nothing. instead, you can try username with the @ sign.
+    1. check your username used to login. Twitter uses username as `account name` in its TOTP. If you input your email address during login, Foxauth will match nothing. Instead, you can try username with the @ sign. But pls also note that this is case-insensitive.
     1. check issuer string saved in entries. If you are not confidence enough, you are **NOT** supposed to touch this. Or the autofill will most probably broken.
 
 1. How can I donate?
