@@ -43,7 +43,9 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
 
 1. How can I donate?
 
-    The owner has **no will** to accept any. Check other members if you hope to.
+    The owner has **no will** to accept any. Check other members if you hope to (if any member would like to accept donation, please add link as unordered link below):
+      - [example member](example link)
+    
 
 1. Why some TOTP entries share the same icon but others don't / why some entry icons look different from website favicon?
 
