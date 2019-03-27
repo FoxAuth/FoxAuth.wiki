@@ -36,10 +36,12 @@ In any case, your secret tokens will **NEVER** be revealed to any irrelevant thi
 
     If you mean Firefox account login page, please visit `about:config`, find `extensions.webextensions.restrictedDomains`, remove three values, `accounts.firefox.com`, `addons.cdn.mozilla.net`, `addons.mozilla.org` from it.
     
-    If any other pages, take Twitter as an example.
+    If any other pages where autofill doesn't work, take Twitter as an example.
     1. check you Container environment. Foxauth will record and match it autoly. Or you may edit that entry by clicking its website icon.
     1. check your username used to login. Twitter uses username as `account name` in its TOTP. If you input your email address during login, Foxauth will match nothing. Instead, you can try username with the @ sign. But pls also note that this is case-insensitive.
     1. check issuer string saved in entries. If you are not confidence enough, you are **NOT** supposed to touch this. Or the autofill will most probably broken.
+
+    If any page where you can't scan a QR, please try to magnify webpage. On Firefox, it is `Ctrl` + `+`.
 
 1. How can I donate?
 
