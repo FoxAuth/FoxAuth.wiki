@@ -15,7 +15,8 @@
     If any other pages where **autofill doesn't work**, take Twitter as an example.
     1. check you **Container environment**. Foxauth will record and match it autoly. Or you may edit that entry by clicking its website icon.
     1. check your **username used to login**. Twitter uses username as `account name` in its TOTP. If you input your email address during login, Foxauth will match nothing. Instead, you can try username with the @ sign. But pls also note that this is case-insensitive.
-      - if you mean **Epic Games**, **Godaddy** or any site uses **SSPanel**, please separate different accounts with Container. There is **nothing** I can do to accomplish autofill on those sites if you have multiple accounts under the same container.
+        - Do note that this step is **NOT** required if you separate all your multiple accounts with Container already.
+        - if you mean **Epic Games**, **Godaddy**, **Facebook** or any site uses **SSPanel**, please **DO** separate different accounts with Container. There is **nothing** I can do to accomplish autofill on those sites if you have multiple accounts under the same container.
     1. check issuer string saved in entries. If you are not confidence enough, you are **NOT** supposed to touch this. Or the autofill will most probably broken.
 
     If any page where you can't scan a QR, please try to:
