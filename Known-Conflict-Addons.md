@@ -1,0 +1,3 @@
+A list of addons that are known to be (probably) conflicted with FoxAuth:
+  - [DuckDuckGo Privacy Essentials](https://github.com/duckduckgo/duckduckgo-privacy-extension)
+  - [uMatrix](https://github.com/gorhill/uMatrix) **WITH CUSTOM RULES** that blocks 3-party cookie breaks Atlassian
