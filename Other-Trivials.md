@@ -11,4 +11,4 @@
 - Donations:
 
     The owner has **no will** to accept any. Check other members if you hope to (if any member would like to accept donation, please add link as unordered link below):
-      - [example member](example link)
+    - [example member](http://example.com/)
