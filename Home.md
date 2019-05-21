@@ -17,6 +17,7 @@
     1. check your **username used to login**. Twitter uses username as `account name` in its TOTP. If you input your email address during login, Foxauth will match nothing. Instead, you can try username with the @ sign. But pls also note that this is case-insensitive.
         - Do note that this step is **NOT** required if you separate all your multiple accounts with Container already.
         - if you mean **Epic Games**, **Godaddy**, **Facebook** or any site uses **SSPanel**, please **DO** separate different accounts with Container. There is **nothing** I can do to accomplish autofill on those sites if you have multiple accounts under the same container.
+        - if you mean any site as a custom instance of **Mastodon**, it is expected to be not working
     1. check issuer string saved in entries. If you are not confidence enough, you are **NOT** supposed to touch this. Or the autofill will most probably broken.
 
     If any page where you can't scan a QR, please try to:
